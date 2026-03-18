@@ -1,0 +1,35 @@
+{
+  "name": "Tekno FC — Panel del Lobo",
+  "short_name": "Tekno FC",
+  "description": "Sistema de gestión de dropshipping para Tekno FC",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a0a0a",
+  "theme_color": "#d4a000",
+  "categories": ["business", "finance"],
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/MppvYB7L/OFERTAS-25.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.postimg.cc/MppvYB7L/OFERTAS-25.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Nueva Venta",
+      "short_name": "Vender",
+      "description": "Registrar una nueva venta",
+      "url": "./?tab=pedidos",
+      "icons": [{ "src": "https://i.postimg.cc/MppvYB7L/OFERTAS-25.png", "sizes": "192x192" }]
+    }
+  ]
+}
